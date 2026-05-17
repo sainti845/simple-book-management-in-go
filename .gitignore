@@ -1,0 +1,5 @@
+.env
+learning_huma_framework
+*.exe
+frontend-dev/node_modules
+frontend-dev/dist
